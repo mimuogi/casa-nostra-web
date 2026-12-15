@@ -7,7 +7,7 @@ tags: noticia
 
 L'**Oficina PROP de Llíria** complix deu anys des de la seua posada en marxa en 2016, quan es va crear amb l'objectiu d'acostar els servicis de l'Administració autonòmica a la població de les comarques de l'interior. El servei va nàixer d'un conveni de col·laboració entre la **Generalitat Valenciana** i l'**Ajuntament de Llíria** per a establir una oficina d'atenció ciutadana mixta en la capital del Camp de Túria.
 
-![Desé aniversari de l'Oficina PROP de Llíria]/assets/continguts/recursos/noticia-15-12-oficina-prop.jpg "L'Oficina PROP de Llíria complix deu anys")
+![Desé aniversari de l'Oficina PROP de Llíria](/assets/continguts/recursos/noticia-15-12-oficina-prop.jpg "L'Oficina PROP de Llíria complix deu anys")
 
 Segons ha explicat la regidora de l'Oficina d'Atenció Ciutadana (OAC), **Juani García**, el conveni es va publicar fa ara una dècada en el *Diari Oficial de la Comunitat Valenciana* (DOCV). La iniciativa va partir de l'Ajuntament, que va traslladar a la Conselleria de Transparència la proposta d'implantar este servici al municipi.
 
